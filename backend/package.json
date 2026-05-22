@@ -1,0 +1,31 @@
+{
+  "name": "syncspace",
+  "version": "1.0.0",
+  "description": "real time collaboration project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node -r dotenv/config index.js",
+    "dev": "nodemon --import=dotenv/config src/index.js",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "mern",
+    "stack"
+  ],
+  "author": "Anshul Patidar",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prettier": "^3.8.3"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.6.2"
+  }
+}
